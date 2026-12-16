@@ -36,6 +36,7 @@ My old account: https://github.com/miladev-ent</h3>
   - 🎁 <a href="https://github.com/milwad-dev/go-shop"> Go Shop</a> (A simple e-commerce backend written in Go, built around a RESTful API)
   - 🎁 <a href="https://github.com/milwad-dev/go-url-shortener"> Go URL Shortner</a> (A Go URL shortener built as two microservices)
   - 🎁 <a href="https://github.com/binafy/go-mini-projects"> Go Mini Projects</a> (A lot of mini projects that were created with Golang)
+  - 🎁 <a href="https://github.com/milwad-dev/ConfigRelay"> ConfigRelay</a> (A lot of mini projects that were created with Golang)
 
 ## PRs on Open Source
 
